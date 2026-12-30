@@ -1,0 +1,14 @@
+{
+  "name": "claymaid",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "test:browser": "node --test \"browser/*.test.js\"",
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
