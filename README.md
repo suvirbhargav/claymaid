@@ -2,6 +2,8 @@
 
 Turn your Mermaid architecture into claymotion. Paste a flowchart or an architecture diagram, and it becomes a small clay world where messages travel along the links, one step at a time.
 
+**Try it:** https://suvirbhargav.github.io/claymaid/
+
 It runs in the browser. There is no server, no build step and no AI, and the diagram never leaves the page. A share link holds the whole diagram after the `#`.
 
 **Save video** makes an MP4 of the whole loop, 1920 × 1080 (upright on a phone). It needs a browser with WebCodecs: a recent Chrome, Edge, Safari or desktop Firefox.
